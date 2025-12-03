@@ -4,5 +4,6 @@ function nej() {
     console.log("Nej är skapad, noooope");
 }
 
-
-null === null
+checkbox = document.getElementById("checkbox");
+textfield = document.getElementById("text-field");
+button = document.getElementByClass("button");
